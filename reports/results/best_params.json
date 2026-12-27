@@ -1,0 +1,23 @@
+{
+    "Logistic Regression": {
+        "classifier__C": 1,
+        "classifier__class_weight": null
+    },
+    "Random Forest": {
+        "classifier__n_estimators": 100,
+        "classifier__min_samples_split": 40,
+        "classifier__min_samples_leaf": 1,
+        "classifier__max_features": "sqrt",
+        "classifier__max_depth": 8
+    },
+    "XGBoost": {
+        "classifier__subsample": 0.9,
+        "classifier__reg_lambda": 5,
+        "classifier__reg_alpha": 5,
+        "classifier__n_estimators": 100,
+        "classifier__min_child_weight": 5,
+        "classifier__max_depth": 2,
+        "classifier__learning_rate": 0.2,
+        "classifier__colsample_bytree": 0.9
+    }
+}
