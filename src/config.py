@@ -40,3 +40,10 @@ RF_PARAMS = {
     "min_samples_leaf": 1,
     "max_features": "sqrt"
 }
+
+# Final model configuration
+MODEL_NAME = "Random Forest"
+
+THRESHOLD_RESULTS_PATH = RESULTS_DIR / "threshold_evaluation.csv"
+
+THRESHOLD_STRATEGY = "Min Precision 60%"
