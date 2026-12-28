@@ -14,6 +14,7 @@ __pycache__/
 # Datasets
 data/raw/
 data/processed/
+data/processed
 
 # Trained model artifacts
 models/*.joblib
@@ -44,3 +45,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Individual customer predictions
+reports/results/predicions.csv
+reports/results/*_predicions.csv
