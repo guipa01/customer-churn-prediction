@@ -29,7 +29,7 @@ def clean_data(df: pd.DataFrame) -> pd.DataFrame:
         errors="coerce"
     )
 
-    # Remove observations with missing total charges
+    # Remove observations with missing `TotalCharges`
     df = df.dropna(subset=["TotalCharges"])
 
     # Remove customer identifier
@@ -46,7 +46,6 @@ def clean_data(df: pd.DataFrame) -> pd.DataFrame:
         raise ValueError("Unexpected or missing target values.")
 
     return df
-
 
 def split_features_target(
     df: pd.DataFrame
@@ -65,7 +64,7 @@ def split_data(
     test_size: float = TEST_SIZE,
     random_state: int = RANDOM_STATE
 ) -> tuple[pd.DataFrame, pd.DataFrame, pd.Series, pd.Series]:
-    """Create reproducible stratified training and testing sets."""
+    """Stratified split of training and test data."""
 
     X_train, X_test, y_train, y_test = train_test_split(
         X,
@@ -81,7 +80,7 @@ def split_data(
 def prepare_data(
     path: Path = RAW_DATA_PATH
 ) -> tuple[pd.DataFrame, pd.DataFrame, pd.Series, pd.Series]:
-    """Load, clean and split the customer churn dataset."""
+    """Load, clean and split the dataset."""
 
     df = load_data(path)
     df = clean_data(df)

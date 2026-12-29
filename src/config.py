@@ -1,6 +1,6 @@
 from pathlib import Path
 
-# project paths
+# Project paths
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
 DATA_DIR = ROOT_DIR / "data"
@@ -13,15 +13,15 @@ REPORTS_DIR = ROOT_DIR / "reports"
 RESULTS_DIR = REPORTS_DIR / "results"
 FIGURES_DIR = REPORTS_DIR / "figures"
 
-# reproducibility
+# Reproducibility
 RANDOM_STATE = 42
 TEST_SIZE = 0.2
 
-# target and identifier
+# Target and identifier
 TARGET = "Churn"
 ID_COLUMN = "customerID"
 
-# feature groups
+# Feature groups
 NUMERICAL_FEATURES = [
     "tenure",
     "MonthlyCharges",
@@ -32,7 +32,7 @@ PASSTHROUGH_FEATURES = [
     "SeniorCitizen"
 ]
 
-# optimized random forest parameters
+# Optimized random forest parameters
 RF_PARAMS = {
     "n_estimators": 100,
     "max_depth": 8,
@@ -43,7 +43,5 @@ RF_PARAMS = {
 
 # Final model configuration
 MODEL_NAME = "Random Forest"
-
 THRESHOLD_RESULTS_PATH = RESULTS_DIR / "threshold_evaluation.csv"
-
 THRESHOLD_STRATEGY = "Min Precision 60%"

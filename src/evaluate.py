@@ -51,6 +51,7 @@ def calculate_metrics(
             y_true, y_pred, beta=2, zero_division=0
         ),
         "ROC-AUC": roc_auc_score(y_true, y_proba),
+        
         "Average Precision": average_precision_score(
             y_true, y_proba
         )

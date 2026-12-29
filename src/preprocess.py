@@ -10,7 +10,7 @@ from src.config import (
 
 
 def build_preprocessor(X: pd.DataFrame) -> ColumnTransformer:
-    """Build an unfitted preprocessing transformer for customer features."""
+    """Build preprocessing transformer for customer features."""
 
     # Identify categorical features
     categorical_features = X.select_dtypes(
@@ -60,7 +60,7 @@ def build_preprocessor(X: pd.DataFrame) -> ColumnTransformer:
                 PASSTHROUGH_FEATURES
             )
         ],
-        remainder="drop"
+        remainder="drop" # drop remaining features
     )
 
     return preprocessor.set_output(transform="pandas")
